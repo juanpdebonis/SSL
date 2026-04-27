@@ -1,1 +1,0 @@
-Hello World! - C Language version used = 202000

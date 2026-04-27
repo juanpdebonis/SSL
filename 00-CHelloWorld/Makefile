@@ -2,7 +2,7 @@ CC = gcc-14
 CFLAGS = -std=c23 -Wall -Wextra -pedantic
 TARGET = hello
 SRC = hello.c
-OUTPUT = ouput.txt
+OUTPUT = output.txt
 
 $(TARGET): $(SRC)
 	$(CC) $(CFLAGS) $(SRC) -o $(TARGET)
